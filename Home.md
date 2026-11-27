@@ -1,2 +1,1 @@
-Welcome to the Arkansas-Reverse-Analysis wiki!
-s
+Arkansas Reverse Analysis wiki. Content is being published.
